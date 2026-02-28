@@ -1,0 +1,53 @@
+{
+  "name": "ethical-cli",
+  "version": "1.0.3",
+  "description": "Ethical CLI — Analyze academic papers for citation accuracy, methodology, and clarity from the command line",
+  "author": "Ethical",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "ethical": "./dist/cli.js",
+    "ethical-review": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    ".env.example"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.0",
+    "inquirer": "^9.3.0",
+    "mammoth": "^1.8.0",
+    "ora": "^8.1.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20",
+    "@types/pdf-parse": "^1.1.4",
+    "tsx": "^4.19.0",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ethical",
+    "literature-review",
+    "academic",
+    "paper-analysis",
+    "citations",
+    "cli"
+  ]
+}

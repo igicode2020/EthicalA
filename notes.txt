@@ -1,0 +1,50 @@
+const TypingAnimation = () => {
+  const baseText = "3D Printing ";
+  const phrases = useMemo(() => ["made faster ", "made efficient ", "with analytics", "made personal", "with Print Forge "], []);
+  const [displayedText, setDisplayedText] = useState(baseText);
+  const [cursorVisible, setCursorVisible] = useState(true);
+  const [phraseIndex, setPhraseIndex] = useState(0);
+  const [charIndex, setCharIndex] = useState(0);
+  const [deleting, setDeleting] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      setIsMobile(/iPhone|iPad|iPod|Android/i.test(navigator.userAgent));
+    }
+  }, []);
+
+  useEffect(() => {
+    const fullText = baseText + phrases[phraseIndex];
+
+    const updateText = () => {
+      if (!deleting) {
+        if (charIndex < fullText.length) {
+          setDisplayedText(fullText.slice(0, charIndex + 1));
+          setCharIndex((prev) => prev + 1);
+        } else {
+          setTimeout(() => setDeleting(true), 1000);
+        }
+      } else {
+        if (charIndex > baseText.length) {
+          setDisplayedText(fullText.slice(0, charIndex - 1));
+          setCharIndex((prev) => prev - 1);
+        } else {
+          setDeleting(false);
+          setPhraseIndex((prev) => (prev + 1) % phrases.length);
+        }
+      }
+    };
+
+    const typingSpeed = deleting ? 50 : 100;
+    const timeout = setTimeout(updateText, typingSpeed);
+
+    return () => clearTimeout(timeout);
+  }, [charIndex, deleting, phraseIndex, phrases]);
+
+  useEffect(() => {
+    const cursorBlinkInterval = setInterval(() => {
+      setCursorVisible((prev) => !prev);
+    }, 500);
+    return () => clearInterval(cursorBlinkInterval);
+  }, []);
