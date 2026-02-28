@@ -1,0 +1,82 @@
+"filename", "language", "Markdown", "JSON", "JSON with Comments", "TypeScript", "YAML", "TypeScript JSX", "PostCSS", "JavaScript", "comment", "blank", "total"
+"c:\Users\alexo\my_projects\Ethical\README.md", "Markdown", 130, 0, 0, 0, 0, 0, 0, 0, 0, 42, 172
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\.eslintrc.json", "JSON with Comments", 0, 0, 3, 0, 0, 0, 0, 0, 0, 1, 4
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\README.md", "Markdown", 23, 0, 0, 0, 0, 0, 0, 0, 0, 14, 37
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\next.config.mjs", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 15, 1, 2, 18
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\package-lock.json", "JSON", 0, 8994, 0, 0, 0, 0, 0, 0, 0, 1, 8995
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\package.json", "JSON", 0, 42, 0, 0, 0, 0, 0, 0, 0, 1, 43
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\postcss.config.mjs", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 6, 1, 2, 9
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\public\pdf.worker.min.mjs", "JavaScript", 0, 0, 0, 0, 0, 0, 0, 2, 26, 0, 28
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\analyses\[id]\route.ts", "TypeScript", 0, 0, 0, 60, 0, 0, 0, 0, 2, 13, 75
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\analyses\by-paper\[paperId]\route.ts", "TypeScript", 0, 0, 0, 32, 0, 0, 0, 0, 1, 6, 39
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\analyses\route.ts", "TypeScript", 0, 0, 0, 71, 0, 0, 0, 0, 3, 10, 84
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\api-keys\[id]\route.ts", "TypeScript", 0, 0, 0, 26, 0, 0, 0, 0, 3, 7, 36
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\api-keys\route.ts", "TypeScript", 0, 0, 0, 83, 0, 0, 0, 0, 9, 13, 105
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\auth\login\route.ts", "TypeScript", 0, 0, 0, 49, 0, 0, 0, 0, 0, 8, 57
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\auth\logout\route.ts", "TypeScript", 0, 0, 0, 6, 0, 0, 0, 0, 0, 2, 8
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\auth\me\route.ts", "TypeScript", 0, 0, 0, 15, 0, 0, 0, 0, 0, 2, 17
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\auth\register\route.ts", "TypeScript", 0, 0, 0, 65, 0, 0, 0, 0, 0, 11, 76
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\conversations\[id]\route.ts", "TypeScript", 0, 0, 0, 60, 0, 0, 0, 0, 2, 13, 75
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\conversations\route.ts", "TypeScript", 0, 0, 0, 60, 0, 0, 0, 0, 2, 9, 71
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\papers\[id]\route.ts", "TypeScript", 0, 0, 0, 66, 0, 0, 0, 0, 2, 15, 83
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\papers\[id]\text\route.ts", "TypeScript", 0, 0, 0, 48, 0, 0, 0, 0, 3, 9, 60
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\papers\route.ts", "TypeScript", 0, 0, 0, 87, 0, 0, 0, 0, 5, 15, 107
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\review\analyze-citations\route.ts", "TypeScript", 0, 0, 0, 170, 0, 0, 0, 0, 15, 20, 205
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\review\route.ts", "TypeScript", 0, 0, 0, 105, 0, 0, 0, 0, 6, 12, 123
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\usage\route.ts", "TypeScript", 0, 0, 0, 135, 0, 0, 0, 0, 12, 12, 159
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\globals.css", "PostCSS", 0, 0, 0, 0, 0, 0, 79, 0, 2, 5, 86
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\layout.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 37, 0, 0, 0, 4, 41
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\login\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 164, 0, 0, 2, 16, 182
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 361, 0, 0, 15, 41, 417
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\register\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 211, 0, 0, 2, 20, 233
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\AgentLog.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 144, 0, 0, 4, 12, 160
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\PaperManager.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 285, 0, 0, 10, 23, 318
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\ReviewPanel.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 945, 0, 0, 59, 77, 1081
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\Sidebar.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 419, 0, 0, 17, 29, 465
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\TopicInput.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 103, 0, 0, 1, 9, 113
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\UsagePanel.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 669, 0, 0, 33, 42, 744
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\agent.ts", "TypeScript", 0, 0, 0, 490, 0, 0, 0, 0, 26, 44, 560
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\auth.ts", "TypeScript", 0, 0, 0, 55, 0, 0, 0, 0, 0, 10, 65
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\mongodb.ts", "TypeScript", 0, 0, 0, 26, 0, 0, 0, 0, 2, 8, 36
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\paper-extract.ts", "TypeScript", 0, 0, 0, 45, 0, 0, 0, 0, 10, 10, 65
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\tools.ts", "TypeScript", 0, 0, 0, 139, 0, 0, 0, 0, 12, 19, 170
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\utils.ts", "TypeScript", 0, 0, 0, 5, 0, 0, 0, 0, 0, 2, 7
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\middleware.ts", "TypeScript", 0, 0, 0, 29, 0, 0, 0, 0, 3, 9, 41
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\tailwind.config.ts", "TypeScript", 0, 0, 0, 59, 0, 0, 0, 0, 0, 2, 61
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\tsconfig.json", "JSON with Comments", 0, 0, 41, 0, 0, 0, 0, 0, 0, 1, 42
+"c:\Users\alexo\my_projects\Ethical\literature-review-agent\vercel.json", "JSON", 0, 7, 0, 0, 0, 0, 0, 0, 0, 1, 8
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\README.md", "Markdown", 299, 0, 0, 0, 0, 0, 0, 0, 0, 83, 382
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\package-lock.json", "JSON", 0, 7013, 0, 0, 0, 0, 0, 0, 0, 1, 7014
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\package.json", "JSON", 0, 36, 0, 0, 0, 0, 0, 0, 0, 1, 37
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\serverless.yml", "YAML", 0, 0, 0, 0, 284, 0, 0, 0, 10, 40, 334
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\analyses.ts", "TypeScript", 0, 0, 0, 161, 0, 0, 0, 0, 6, 30, 197
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\apiKeys.ts", "TypeScript", 0, 0, 0, 108, 0, 0, 0, 0, 5, 20, 133
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\auth.ts", "TypeScript", 0, 0, 0, 124, 0, 0, 0, 0, 4, 22, 150
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\batch.ts", "TypeScript", 0, 0, 0, 159, 0, 0, 0, 0, 11, 26, 196
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\conversations.ts", "TypeScript", 0, 0, 0, 121, 0, 0, 0, 0, 4, 22, 147
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\papers.ts", "TypeScript", 0, 0, 0, 169, 0, 0, 0, 0, 12, 36, 217
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\review.ts", "TypeScript", 0, 0, 0, 136, 0, 0, 0, 0, 9, 24, 169
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\search.ts", "TypeScript", 0, 0, 0, 59, 0, 0, 0, 0, 2, 15, 76
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\usage.ts", "TypeScript", 0, 0, 0, 114, 0, 0, 0, 0, 5, 12, 131
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\workflows.ts", "TypeScript", 0, 0, 0, 248, 0, 0, 0, 0, 10, 43, 301
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\agent.ts", "TypeScript", 0, 0, 0, 418, 0, 0, 0, 0, 14, 40, 472
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\auth.ts", "TypeScript", 0, 0, 0, 101, 0, 0, 0, 0, 29, 19, 149
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\env.ts", "TypeScript", 0, 0, 0, 2, 0, 0, 0, 0, 3, 2, 7
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\mongodb.ts", "TypeScript", 0, 0, 0, 25, 0, 0, 0, 0, 5, 8, 38
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\response.ts", "TypeScript", 0, 0, 0, 48, 0, 0, 0, 0, 27, 11, 86
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\tools.ts", "TypeScript", 0, 0, 0, 136, 0, 0, 0, 0, 12, 16, 164
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\usage.ts", "TypeScript", 0, 0, 0, 30, 0, 0, 0, 0, 4, 3, 37
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\workflow-engine.ts", "TypeScript", 0, 0, 0, 319, 0, 0, 0, 0, 11, 53, 383
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\src\types\index.ts", "TypeScript", 0, 0, 0, 101, 0, 0, 0, 0, 6, 17, 124
+"c:\Users\alexo\my_projects\Ethical\literature-review-api\tsconfig.json", "JSON with Comments", 0, 0, 20, 0, 0, 0, 0, 0, 0, 1, 21
+"c:\Users\alexo\my_projects\Ethical\literature-review-cli\README.md", "Markdown", 138, 0, 0, 0, 0, 0, 0, 0, 0, 58, 196
+"c:\Users\alexo\my_projects\Ethical\literature-review-cli\package-lock.json", "JSON", 0, 1665, 0, 0, 0, 0, 0, 0, 0, 1, 1666
+"c:\Users\alexo\my_projects\Ethical\literature-review-cli\package.json", "JSON", 0, 53, 0, 0, 0, 0, 0, 0, 0, 1, 54
+"c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\api-client.ts", "TypeScript", 0, 0, 0, 139, 0, 0, 0, 0, 9, 33, 181
+"c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\cli.ts", "TypeScript", 0, 0, 0, 519, 0, 0, 0, 0, 41, 70, 630
+"c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\config.ts", "TypeScript", 0, 0, 0, 72, 0, 0, 0, 0, 24, 24, 120
+"c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\extractor.ts", "TypeScript", 0, 0, 0, 35, 0, 0, 0, 0, 6, 9, 50
+"c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\formatter.ts", "TypeScript", 0, 0, 0, 75, 0, 0, 0, 0, 5, 15, 95
+"c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\index.ts", "TypeScript", 0, 0, 0, 5, 0, 0, 0, 0, 1, 1, 7
+"c:\Users\alexo\my_projects\Ethical\literature-review-cli\tsconfig.json", "JSON with Comments", 0, 0, 21, 0, 0, 0, 0, 0, 0, 1, 22
+"Total", "-", 590, 17810, 85, 5410, 284, 3338, 79, 23, 566, 1382, 29567

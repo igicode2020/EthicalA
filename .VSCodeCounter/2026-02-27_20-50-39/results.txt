@@ -1,0 +1,158 @@
+Date : 2026-02-27 20:50:39
+Directory : c:\Users\alexo\my_projects\Ethical
+Total : 80 files,  27619 codes, 566 comments, 1382 blanks, all 29567 lines
+
+Languages
++--------------------+------------+------------+------------+------------+------------+
+| language           | files      | code       | comment    | blank      | total      |
++--------------------+------------+------------+------------+------------+------------+
+| JSON               |          7 |     17,810 |          0 |          7 |     17,817 |
+| TypeScript         |         50 |      5,410 |        383 |        852 |      6,645 |
+| TypeScript JSX     |         10 |      3,338 |        143 |        273 |      3,754 |
+| Markdown           |          4 |        590 |          0 |        197 |        787 |
+| YAML               |          1 |        284 |         10 |         40 |        334 |
+| JSON with Comments |          4 |         85 |          0 |          4 |         89 |
+| PostCSS            |          1 |         79 |          2 |          5 |         86 |
+| JavaScript         |          3 |         23 |         28 |          4 |         55 |
++--------------------+------------+------------+------------+------------+------------+
+
+Directories
++-------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                        | files      | code       | comment    | blank      | total      |
++-------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                           |         80 |     27,619 |        566 |      1,382 |     29,567 |
+| . (Files)                                                                                                   |          1 |        130 |          0 |         42 |        172 |
+| literature-review-agent                                                                                     |         45 |     14,536 |        291 |        582 |     15,409 |
+| literature-review-agent (Files)                                                                             |          9 |      9,190 |          2 |         25 |      9,217 |
+| literature-review-agent\public                                                                              |          1 |          2 |         26 |          0 |         28 |
+| literature-review-agent\src                                                                                 |         35 |      5,344 |        263 |        557 |      6,164 |
+| literature-review-agent\src (Files)                                                                         |          1 |         29 |          3 |          9 |         41 |
+| literature-review-agent\src\app                                                                             |         22 |      1,990 |         86 |        263 |      2,339 |
+| literature-review-agent\src\app (Files)                                                                     |          3 |        477 |         17 |         50 |        544 |
+| literature-review-agent\src\app\api                                                                         |         17 |      1,138 |         65 |        177 |      1,380 |
+| literature-review-agent\src\app\api\analyses                                                                |          3 |        163 |          6 |         29 |        198 |
+| literature-review-agent\src\app\api\analyses (Files)                                                        |          1 |         71 |          3 |         10 |         84 |
+| literature-review-agent\src\app\api\analyses\[id]                                                           |          1 |         60 |          2 |         13 |         75 |
+| literature-review-agent\src\app\api\analyses\by-paper                                                       |          1 |         32 |          1 |          6 |         39 |
+| literature-review-agent\src\app\api\analyses\by-paper\[paperId]                                             |          1 |         32 |          1 |          6 |         39 |
+| literature-review-agent\src\app\api\api-keys                                                                |          2 |        109 |         12 |         20 |        141 |
+| literature-review-agent\src\app\api\api-keys (Files)                                                        |          1 |         83 |          9 |         13 |        105 |
+| literature-review-agent\src\app\api\api-keys\[id]                                                           |          1 |         26 |          3 |          7 |         36 |
+| literature-review-agent\src\app\api\auth                                                                    |          4 |        135 |          0 |         23 |        158 |
+| literature-review-agent\src\app\api\auth\login                                                              |          1 |         49 |          0 |          8 |         57 |
+| literature-review-agent\src\app\api\auth\logout                                                             |          1 |          6 |          0 |          2 |          8 |
+| literature-review-agent\src\app\api\auth\me                                                                 |          1 |         15 |          0 |          2 |         17 |
+| literature-review-agent\src\app\api\auth\register                                                           |          1 |         65 |          0 |         11 |         76 |
+| literature-review-agent\src\app\api\conversations                                                           |          2 |        120 |          4 |         22 |        146 |
+| literature-review-agent\src\app\api\conversations (Files)                                                   |          1 |         60 |          2 |          9 |         71 |
+| literature-review-agent\src\app\api\conversations\[id]                                                      |          1 |         60 |          2 |         13 |         75 |
+| literature-review-agent\src\app\api\papers                                                                  |          3 |        201 |         10 |         39 |        250 |
+| literature-review-agent\src\app\api\papers (Files)                                                          |          1 |         87 |          5 |         15 |        107 |
+| literature-review-agent\src\app\api\papers\[id]                                                             |          2 |        114 |          5 |         24 |        143 |
+| literature-review-agent\src\app\api\papers\[id] (Files)                                                     |          1 |         66 |          2 |         15 |         83 |
+| literature-review-agent\src\app\api\papers\[id]\text                                                        |          1 |         48 |          3 |          9 |         60 |
+| literature-review-agent\src\app\api\review                                                                  |          2 |        275 |         21 |         32 |        328 |
+| literature-review-agent\src\app\api\review (Files)                                                          |          1 |        105 |          6 |         12 |        123 |
+| literature-review-agent\src\app\api\review\analyze-citations                                                |          1 |        170 |         15 |         20 |        205 |
+| literature-review-agent\src\app\api\usage                                                                   |          1 |        135 |         12 |         12 |        159 |
+| literature-review-agent\src\app\login                                                                       |          1 |        164 |          2 |         16 |        182 |
+| literature-review-agent\src\app\register                                                                    |          1 |        211 |          2 |         20 |        233 |
+| literature-review-agent\src\components                                                                      |          6 |      2,565 |        124 |        192 |      2,881 |
+| literature-review-agent\src\lib                                                                             |          6 |        760 |         50 |         93 |        903 |
+| literature-review-api                                                                                       |         24 |     10,231 |        189 |        545 |     10,965 |
+| literature-review-api (Files)                                                                               |          5 |      7,652 |         10 |        126 |      7,788 |
+| literature-review-api\src                                                                                   |         19 |      2,579 |        179 |        419 |      3,177 |
+| literature-review-api\src\handlers                                                                          |         10 |      1,399 |         68 |        250 |      1,717 |
+| literature-review-api\src\lib                                                                               |          8 |      1,079 |        105 |        152 |      1,336 |
+| literature-review-api\src\types                                                                             |          1 |        101 |          6 |         17 |        124 |
+| literature-review-cli                                                                                       |         10 |      2,722 |         86 |        213 |      3,021 |
+| literature-review-cli (Files)                                                                               |          4 |      1,877 |          0 |         61 |      1,938 |
+| literature-review-cli\src                                                                                   |          6 |        845 |         86 |        152 |      1,083 |
++-------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-------------------------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| filename                                                                                                    | language           | code       | comment    | blank      | total      |
++-------------------------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| c:\Users\alexo\my_projects\Ethical\README.md                                                                | Markdown           |        130 |          0 |         42 |        172 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\.eslintrc.json                                   | JSON with Comments |          3 |          0 |          1 |          4 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\README.md                                        | Markdown           |         23 |          0 |         14 |         37 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\next.config.mjs                                  | JavaScript         |         15 |          1 |          2 |         18 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\package-lock.json                                | JSON               |      8,994 |          0 |          1 |      8,995 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\package.json                                     | JSON               |         42 |          0 |          1 |         43 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\postcss.config.mjs                               | JavaScript         |          6 |          1 |          2 |          9 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\public\pdf.worker.min.mjs                        | JavaScript         |          2 |         26 |          0 |         28 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\analyses\[id]\route.ts               | TypeScript         |         60 |          2 |         13 |         75 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\analyses\by-paper\[paperId]\route.ts | TypeScript         |         32 |          1 |          6 |         39 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\analyses\route.ts                    | TypeScript         |         71 |          3 |         10 |         84 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\api-keys\[id]\route.ts               | TypeScript         |         26 |          3 |          7 |         36 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\api-keys\route.ts                    | TypeScript         |         83 |          9 |         13 |        105 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\auth\login\route.ts                  | TypeScript         |         49 |          0 |          8 |         57 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\auth\logout\route.ts                 | TypeScript         |          6 |          0 |          2 |          8 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\auth\me\route.ts                     | TypeScript         |         15 |          0 |          2 |         17 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\auth\register\route.ts               | TypeScript         |         65 |          0 |         11 |         76 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\conversations\[id]\route.ts          | TypeScript         |         60 |          2 |         13 |         75 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\conversations\route.ts               | TypeScript         |         60 |          2 |          9 |         71 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\papers\[id]\route.ts                 | TypeScript         |         66 |          2 |         15 |         83 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\papers\[id]\text\route.ts            | TypeScript         |         48 |          3 |          9 |         60 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\papers\route.ts                      | TypeScript         |         87 |          5 |         15 |        107 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\review\analyze-citations\route.ts    | TypeScript         |        170 |         15 |         20 |        205 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\review\route.ts                      | TypeScript         |        105 |          6 |         12 |        123 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\api\usage\route.ts                       | TypeScript         |        135 |         12 |         12 |        159 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\globals.css                              | PostCSS            |         79 |          2 |          5 |         86 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\layout.tsx                               | TypeScript JSX     |         37 |          0 |          4 |         41 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\login\page.tsx                           | TypeScript JSX     |        164 |          2 |         16 |        182 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\page.tsx                                 | TypeScript JSX     |        361 |         15 |         41 |        417 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\app\register\page.tsx                        | TypeScript JSX     |        211 |          2 |         20 |        233 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\AgentLog.tsx                      | TypeScript JSX     |        144 |          4 |         12 |        160 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\PaperManager.tsx                  | TypeScript JSX     |        285 |         10 |         23 |        318 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\ReviewPanel.tsx                   | TypeScript JSX     |        945 |         59 |         77 |      1,081 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\Sidebar.tsx                       | TypeScript JSX     |        419 |         17 |         29 |        465 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\TopicInput.tsx                    | TypeScript JSX     |        103 |          1 |          9 |        113 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\components\UsagePanel.tsx                    | TypeScript JSX     |        669 |         33 |         42 |        744 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\agent.ts                                 | TypeScript         |        490 |         26 |         44 |        560 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\auth.ts                                  | TypeScript         |         55 |          0 |         10 |         65 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\mongodb.ts                               | TypeScript         |         26 |          2 |          8 |         36 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\paper-extract.ts                         | TypeScript         |         45 |         10 |         10 |         65 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\tools.ts                                 | TypeScript         |        139 |         12 |         19 |        170 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\lib\utils.ts                                 | TypeScript         |          5 |          0 |          2 |          7 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\src\middleware.ts                                | TypeScript         |         29 |          3 |          9 |         41 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\tailwind.config.ts                               | TypeScript         |         59 |          0 |          2 |         61 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\tsconfig.json                                    | JSON with Comments |         41 |          0 |          1 |         42 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-agent\vercel.json                                      | JSON               |          7 |          0 |          1 |          8 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\README.md                                          | Markdown           |        299 |          0 |         83 |        382 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\package-lock.json                                  | JSON               |      7,013 |          0 |          1 |      7,014 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\package.json                                       | JSON               |         36 |          0 |          1 |         37 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\serverless.yml                                     | YAML               |        284 |         10 |         40 |        334 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\analyses.ts                           | TypeScript         |        161 |          6 |         30 |        197 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\apiKeys.ts                            | TypeScript         |        108 |          5 |         20 |        133 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\auth.ts                               | TypeScript         |        124 |          4 |         22 |        150 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\batch.ts                              | TypeScript         |        159 |         11 |         26 |        196 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\conversations.ts                      | TypeScript         |        121 |          4 |         22 |        147 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\papers.ts                             | TypeScript         |        169 |         12 |         36 |        217 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\review.ts                             | TypeScript         |        136 |          9 |         24 |        169 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\search.ts                             | TypeScript         |         59 |          2 |         15 |         76 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\usage.ts                              | TypeScript         |        114 |          5 |         12 |        131 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\handlers\workflows.ts                          | TypeScript         |        248 |         10 |         43 |        301 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\agent.ts                                   | TypeScript         |        418 |         14 |         40 |        472 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\auth.ts                                    | TypeScript         |        101 |         29 |         19 |        149 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\env.ts                                     | TypeScript         |          2 |          3 |          2 |          7 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\mongodb.ts                                 | TypeScript         |         25 |          5 |          8 |         38 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\response.ts                                | TypeScript         |         48 |         27 |         11 |         86 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\tools.ts                                   | TypeScript         |        136 |         12 |         16 |        164 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\usage.ts                                   | TypeScript         |         30 |          4 |          3 |         37 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\lib\workflow-engine.ts                         | TypeScript         |        319 |         11 |         53 |        383 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\src\types\index.ts                                 | TypeScript         |        101 |          6 |         17 |        124 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-api\tsconfig.json                                      | JSON with Comments |         20 |          0 |          1 |         21 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-cli\README.md                                          | Markdown           |        138 |          0 |         58 |        196 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-cli\package-lock.json                                  | JSON               |      1,665 |          0 |          1 |      1,666 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-cli\package.json                                       | JSON               |         53 |          0 |          1 |         54 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\api-client.ts                                  | TypeScript         |        139 |          9 |         33 |        181 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\cli.ts                                         | TypeScript         |        519 |         41 |         70 |        630 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\config.ts                                      | TypeScript         |         72 |         24 |         24 |        120 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\extractor.ts                                   | TypeScript         |         35 |          6 |          9 |         50 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\formatter.ts                                   | TypeScript         |         75 |          5 |         15 |         95 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-cli\src\index.ts                                       | TypeScript         |          5 |          1 |          1 |          7 |
+| c:\Users\alexo\my_projects\Ethical\literature-review-cli\tsconfig.json                                      | JSON with Comments |         21 |          0 |          1 |         22 |
+| Total                                                                                                       |                    |     27,619 |        566 |      1,382 |     29,567 |
++-------------------------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
